@@ -1,0 +1,8 @@
+timestamp,level,message,service
+2025-01-01T09:00:00Z,INFO,Service started,auth
+2025-01-01T09:01:00Z,ERROR,DB connection timeout,auth
+2025-01-01T09:02:00Z,WARN,Slow response,api
+2025-01-01T09:03:00Z,ERROR,NullPointer in handler,api
+2025-01-01T09:04:00Z,INFO,Healthcheck OK,api
+2025-01-01T09:05:00Z,ERROR,OutOfMemory simulation,payment
+2025-01-01T09:06:00Z,INFO,Job finished,billing
